@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produtos de Vendas Automáticas</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    color:#222;
+}
+
+header{
+    background:#0f5132;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.section{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.green-bg{
+    background:#f4fff8;
+}
+
+h2{
+    color:#0f5132;
+}
+
+.benefits{
+    max-width:800px;
+    margin:0 auto;
+    text-align:left;
+}
+
+.benefits li{
+    margin:12px 0;
+    font-size:18px;
+}
+
+.price{
+    font-size:38px;
+    color:#198754;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:#888;
+}
+
+.button{
+    display:inline-block;
+    background:#198754;
+    color:white;
+    padding:18px 40px;
+    font-size:20px;
+    text-decoration:none;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.button:hover{
+    background:#146c43;
+}
+
+.countdown{
+    margin-top:15px;
+    color:#dc3545;
+    font-size:18px;
+}
+
+.testimonial{
+    background:white;
+    max-width:600px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.05);
+}
+
+.guarantee{
+    background:#0f5132;
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+
+footer{
+    background:#e9f7ef;
+    padding:20px;
+    text-align:center;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Descubra Como Criar Vendas Automáticas Todos os Dias</h1>
+    <p>Mesmo que você esteja começando do zero</p>
+</header>
+
+<div class="section green-bg">
+    <h2>O que você vai aprender:</h2>
+    <ul class="benefits">
+        <li>✔ Como montar uma estrutura de vendas 100% automática</li>
+        <li>✔ Como gerar tráfego e vender no piloto automático</li>
+        <li>✔ Como usar páginas simples que convertem</li>
+        <li>✔ Estratégia validada para iniciantes</li>
+        <li>✔ Modelo pronto para copiar e colar</li>
+    </ul>
+
+    <div class="old-price">De R$197</div>
+    <div class="price">Por apenas R$47</div>
+
+    <a href="https://seu-checkout.com" class="button">
+        QUERO ACESSO IMEDIATO
+    </a>
+
+    <div class="countdown" id="countdown"></div>
+</div>
+
+<div class="section">
+    <h2>Resultados Reais</h2>
+
+    <div class="testimonial">
+        ⭐⭐⭐⭐⭐  
+        <p>"Segui o passo a passo e fiz minhas primeiras vendas automáticas em poucos dias."</p>
+        <strong>- João M.</strong>
+    </div>
+
+    <div class="testimonial">
+        ⭐⭐⭐⭐⭐  
+        <p>"Simplesmente o método mais direto que já vi."</p>
+        <strong>- Carla S.</strong>
+    </div>
+</div>
+
+<div class="guarantee">
+    <h2>Garantia Incondicional de 7 Dias</h2>
+    <p>Se você não gostar, devolvemos 100% do seu dinheiro.</p>
+</div>
+
+<footer>
+    © 2026 Produtos de Vendas Automáticas - Todos os direitos reservados
+</footer>
+
+<script>
+var time = 15 * 60;
+var countdownElement = document.getElementById("countdown");
+
+var timer = setInterval(function() {
+    var minutes = Math.floor(time / 60);
+    var seconds = time % 60;
+
+    countdownElement.innerHTML =
+    "⚠ Oferta expira em: " + minutes + "m " + seconds + "s";
+
+    time--;
+
+    if (time < 0) {
+        clearInterval(timer);
+        countdownElement.innerHTML = "Oferta encerrada!";
+    }
+}, 1000);
+</script>
+
+</body>
+</html>
